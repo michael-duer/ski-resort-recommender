@@ -1,0 +1,321 @@
+slug,name,canton,municipality,lat,lon,top,base,vertical,lifts,liftsMapped,pisteKm,easyKm,intermediateKm,advancedKm,skiRouteKm,sledKm,dayPassCHF,dynamicPrice,magicPass,webcam,border,website
+portes-du-soleil,Les Portes du Soleil,VS,Champéry,46.1789,6.8697,2277,920,1357,190,190,420.4,244.8,142.9,31.6,0.9,1.9,,0,0,https://www.portesdusoleil.com/webcams/,FR,https://www.portesdusoleil.com
+4-vallees,4 Vallées,VS,Val de Bagnes,46.0961,7.2286,3300,821,2479,78,78,158.3,60.4,81.1,15.7,43.4,4.7,94,0,0,https://www.verbier.ch/pratique/live/webcams/,,https://www.4vallees.ch
+zermatt,Zermatt - Matterhorn,VS,Zermatt,46.0207,7.7491,3889,1558,2331,60,60,210,45,149,16,26.1,0.6,89,1,0,https://zermatt.swiss/info/webcams,IT,https://www.zermatt.ch
+arosa-lenzerheide,Arosa Lenzerheide,GR,Churwalden,46.7599,9.58595,2857,1242,1615,49,49,175.1,94.8,49.2,14.2,4.4,1,89,1,0,https://arosalenzerheide.swiss/en/Ski-Area/Up-to-date/Webcams,,https://arosalenzerheide.swiss
+samnaun,Samnaun - Silvretta Arena,GR,Samnaun,46.9437,10.3606,2878,1350,1528,45,45,152.8,42.8,83.2,26.8,10.7,6.6,82,0,0,https://www.engadin.com/de/webcams-engadin,AT,https://www.engadin.com
+laax,Laax,GR,Flims,46.84122,9.22721,3018,1050,1968,37,37,114.2,57.5,44.8,11.9,31.9,1.8,56,1,0,https://www.laax.com/en/webcams,,https://www.laax.com
+aletsch-arena,Aletsch Arena,VS,Mörel-Filet,46.39357,8.0648,2869,802,2067,37,37,89.2,42.3,35.4,7.8,9.3,3.4,53,1,0,https://www.aletscharena.ch/hier-jetzt/live/webcams,,https://www.aletscharena.ch
+villars-gryon-diablerets,Villars - Gryon - Les Diablerets,VD,Ormont-Dessus,46.31751,7.09378,2098,1127,971,30,30,61.2,40.6,19.6,1,3.9,6.9,75,0,1,https://www.alpesvaudoises.ch/fr/Z35,,https://www.villars-diablerets.ch
+saas-fee,Saas-Fee,VS,Saas-Fee,46.08634,7.91406,3566,1778,1788,25,25,49.4,23,24.1,2.3,4.2,0.2,84,0,1,https://www.saas-fee.ch/de/webcam,,https://www.saas-fee.ch
+corviglia,St. Moritz - Corviglia,GR,Samedan,46.50522,9.81934,3057,1722,1335,24,24,65.1,23.3,31.2,10.6,0,0,84.6,0,0,https://www.stmoritz.com/en/live/webcams,,https://www.mountains.ch
+grindelwald-wengen,Kleine Scheidegg - Männlichen,BE,Grindelwald,46.5972,7.95263,2394,938,1456,23,23,92.9,37.9,43,12,2.5,22.7,79,0,0,https://www.jungfrau.ch/en-gb/live/webcams/,,https://www.jungfrau.ch
+flumserberg,Flumserberg,SG,Quarten,47.08267,9.27265,2222,426,1796,23,23,55,12.4,30.8,8.8,4.8,2.4,72,0,0,https://www.flumserberg.ch/en/information/Webcam,,https://www.flumserberg.ch
+grimentz-zinal,Grimentz - Zinal,VS,Anniviers,46.16203,7.5772,2877,1384,1493,22,22,66.1,21.8,24.8,18.7,5.8,0.4,75,0,1,https://www.valdanniviers.ch/fr/Z21601/noswebcams,,https://www.valdanniviers.ch
+crans-montana,Crans-Montana,VS,Crans-Montana,46.333,7.48566,2887,1504,1383,22,22,63.1,14.5,38.1,10.5,3.2,0,69,1,0,https://www.crans-montana.ch/fr/webcam,,https://www.crans-montana.ch
+la-dole,La Dôle - Les Tuffes,VD,Gingins,46.4334,6.0985,1662,1138,524,22,22,37.3,24.1,9.4,3.8,0,0,,0,0,,FR,
+engelberg-titlis,Titlis Engelberg,OW,Engelberg,46.79218,8.40074,3040,995,2045,21,21,41.4,16.9,20.4,3.6,1.3,3.4,,0,0,https://www.titlis.ch/en/live/webcams,,https://www.titlis.ch
+davos-parsenn,Parsenn,GR,Klosters,46.84592,9.82785,2844,993,1851,20,20,76.6,17.5,47.7,11.4,3.6,0.1,87,0,0,https://www.davosklostersmountains.ch/en/mountains/winter/live-info/webcams,,https://www.davos.ch
+obersaxen-mundaun,Obersaxen Mundaun,GR,Obersaxen Mundaun,46.74133,9.1351,2267,1099,1168,19,19,91.7,47.1,39.9,4.5,5.3,2.8,,0,0,https://www.obersaxenmundaun.swiss/freizeit-und-arbeit/tourismus/webcam/,,https://www.obersaxenmundaun.swiss
+adelboden-lenk,Adelboden - Lenk,BE,Lenk,46.46197,7.51029,2197,1073,1124,19,19,87.5,44.7,32.5,10.3,0.4,1.9,,0,0,https://www.adelboden-lenk.ch/de/Service/Webcams,,https://www.adelboden-lenk.ch
+savognin,Savognin,GR,Surses,46.58303,9.56574,2799,1168,1631,18,18,48.4,25.1,21.4,1.9,0,1.1,,0,0,https://www.valsurses.ch/de/webcams,,https://www.savogninbergbahnen.ch
+andermatt-sedrun,Andermatt - Oberalp - Sedrun,GR,Tujetsch,46.65531,8.66557,2594,1361,1233,18,18,47.1,25,18.7,3.4,6.7,4.6,99,0,0,https://www.andermatt-sedrun-disentis.ch/en/stories/webcams,,https://www.andermatt-sedrun-disentis.ch
+muerren-schilthorn,Mürren - Schilthorn,BE,Lauterbrunnen,46.56396,7.88324,2954,800,2154,18,18,41.5,16.6,15,9.9,0,0,79,0,0,https://muerren.swiss/en/service/webcams.html,,https://www.schilthorn.ch
+mythenregion,Mythenregion,SZ,Schwyz,47.02929,8.70946,1591,607,984,17,17,44.8,24.1,18.8,1.9,0,0.7,49,0,0,https://www.mythenregion.ch/sommer/info/webcams/,,https://www.mythenregion.ch
+meiringen-hasliberg,Meiringen-Hasliberg,BE,Meiringen,46.74965,8.22954,2429,595,1834,16,16,51.1,18.7,27,5.4,0,0,,0,1,https://meiringen-hasliberg.ch/Infos/webcam,,https://www.meiringen-hasliberg.ch
+st-luc-chandolin,Saint-Luc - Chandolin,VS,Anniviers,46.24094,7.6165,2970,1680,1290,16,16,48.6,19.9,26.5,2.2,10.1,0.1,66,0,1,https://www.valdanniviers.ch/fr/Z21601/noswebcams,,https://www.valdanniviers.ch
+soerenberg,Sörenberg,LU,Flühli,46.81075,8.03201,2266,1119,1147,16,16,34,17.5,11,5.5,0,0,64,0,1,https://www.soerenberg.ch/en/en/webcams,,https://www.soerenberg.ch
+gstaad-rinderberg,Gstaad - Rinderberg - Saanerslochgrat - Horneggli,BE,Zweisimmen,46.50585,7.33757,2004,944,1060,15,15,58.9,36.7,16.9,5.3,1.8,0,,0,1,https://bergbahnen-gstaad.ch/en/winter/information/webcams,,https://www.gstaad.ch
+leukerbad,Leukerbad,VS,Leukerbad,46.37718,7.63465,2591,1383,1208,15,15,25.5,3,13.9,7.9,3.1,0.2,,0,1,https://leukerbad.ch/en/webcam,,https://www.leukerbad.ch
+klewenalp,Klewenalp - Stockhütte,NW,Beckenried,46.93959,8.48776,1938,436,1502,15,15,17.9,13,4.7,0,0.8,0,58,0,1,https://www.klewenalp.ch/live-am-berg/webcams,,https://www.klewenalp.ch
+graechen,Grächen,VS,Grächen,46.20129,7.86451,2864,1618,1246,15,15,15.9,4.4,11.2,0,1,2.6,53,1,0,https://graechen.ch/en/Info-service/Webcams,,https://www.graechen.ch
+corvatsch,Corvatsch - Furtschellas,GR,St. Moritz,46.43242,9.8076,3303,1778,1525,14,14,39.3,5.4,28.8,5.1,0,0,,0,0,https://www.corvatsch-diavolezza.ch/aktuelles/webcams,,https://www.corvatsch.ch
+pizol,Pizol,SG,Bad Ragaz,46.993,9.43586,2250,490,1760,14,14,35.9,15.9,14.1,5.9,4.8,3.2,67,0,0,https://pizol.com/en/current/webcam/,,https://www.pizol.com
+melchsee-frutt,Melchsee-Frutt,OW,Kerns,46.77712,8.2762,2248,1080,1168,14,14,31.9,18.7,7.6,5.6,0,7.9,,0,1,https://frutt.ch/sommer/wetter,,https://www.melchsee-frutt.ch
+les-mosses,Les Mosses - La Lécherette,VD,Château-d'Oex,46.40315,7.0978,1874,1379,495,14,14,25.7,13.2,9.5,3,0,0,,0,1,https://www.alpesvaudoises.ch/fr/Z108,,https://www.lesmosses.ch
+scuol,Scuol - Motta Naluns,GR,Scuol,46.81845,10.27138,2793,1287,1506,13,13,42.3,18.4,20.6,3.3,0,3.4,,0,0,https://www.engadin.com/de/webcams-engadin,,https://www.engadin.com
+anzere,Anzère,VS,Ayent,46.31182,7.39686,2413,1445,968,13,13,34,12.2,16.1,5.6,2.3,2,72,0,1,https://www.anzere.ch/fr/webcams-352,,https://www.anzere.ch
+stoos,Stoos,SZ,Schwyz,46.97827,8.66458,1928,563,1365,13,13,19.3,2,12.3,5,0,0,,0,0,https://www.stoos.ch/en/webcams,,https://www.stoos.ch
+belalp,Belalp,VS,Naters,46.37729,7.97321,3117,1322,1795,12,12,39.4,19.8,9.3,10.3,5.9,0,70,1,1,https://www.belalp.ch/de/webcams,,https://www.belalp.ch
+disentis,Disentis,GR,Disentis/Mustér,46.70344,8.80202,2833,1218,1615,12,12,30.6,17.8,8.2,4.6,4.3,0,99,0,0,https://www.andermatt-sedrun-disentis.ch/en/stories/webcams,,https://www.andermatt-sedrun-disentis.ch
+davos-jakobshorn,Jakobshorn,GR,Davos,46.779,9.83524,2571,1532,1039,12,12,30.3,22.2,5.8,2.3,7,0,87,0,0,https://www.davosklostersmountains.ch/en/mountains/winter/live-info/webcams,,https://www.davos.ch
+glacier-3000,Glacier 3000,BE,Gsteig,46.33565,7.22111,2960,1330,1630,12,12,27.3,9.4,5,12.9,1.4,0,79,0,1,https://www.glacier3000.ch/en/webcams/,,https://www.glacier3000.ch
+davos-madrisa,Madrisa,GR,Klosters,46.90584,9.86613,2615,1152,1463,12,12,24.6,6.1,15.7,2.8,2.9,3.3,,0,0,https://www.davosklostersmountains.ch/en/mountains/winter/live-info/webcams,,https://www.davos.ch
+leysin,Leysin,VD,Leysin,46.36189,7.01648,2198,1237,961,12,12,24.5,17.5,5.5,1.5,0.6,0.3,,0,1,https://www.alpesvaudoises.ch/en/Z103/leysin/webcam-leysin,,https://www.leysin.ch
+grindelwald-first,First,BE,Grindelwald,46.64336,8.05745,2498,1024,1474,11,11,39,17.5,13.7,7.2,0.8,16.3,79,0,0,https://www.jungfrau.ch/en-gb/live/webcams/,,https://www.jungfrau.ch
+brigels,Brigels - Waltensburg - Andiast,GR,Breil/Brigels,46.78178,9.07058,2416,1102,1314,11,11,30.9,6.5,20.6,3.8,0,0,69,0,0,https://www.brigels-bergbahnen.ch/webcams,,https://www.brigels-bergbahnen.ch
+elsigen-metsch,Elsigen-Metsch,BE,Frutigen,46.5207,7.6264,2283,1302,981,11,11,28.1,10.7,14.8,2.6,0,0,,0,0,https://elsigen-metsch.ch/webcam/,,https://www.elsigen-metsch.ch
+vercorin,Vercorin,VS,Chalais,46.23917,7.53169,2374,559,1815,11,11,17.4,6.7,9.2,1.5,6.9,0,39,0,1,https://www.vercorin.ch/fr/Z15144/webcams,,https://www.vercorin.ch
+gstaad-eggli,Eggli - La Videmanette,VD,Rougemont,46.46673,7.24287,2155,968,1187,10,10,35,23.7,6.1,5.1,0,0,,0,1,https://bergbahnen-gstaad.ch/en/winter/information/webcams,,https://www.gstaad.ch
+lenk-betelberg,Betelberg,BE,Lenk,46.44398,7.42404,2001,1086,915,10,10,23.6,11.3,11.9,0.4,0,0,,0,0,https://lenk-simmental.ch/mehr/wetter-webcams,,https://www.lenk-simmental.ch
+wildhaus,Wildhaus - Gamserrugg,SG,Wildhaus-Alt St. Johann,47.19144,9.34585,2070,1016,1054,10,10,20.6,4.9,12.7,3,4.5,4.2,,0,0,https://wildhaus.ch/de/live/webcam.html,,https://www.wildhaus.ch
+bugnenets-savagnieres,Les Bugnenets - Savagnières,NE,Val-de-Ruz,47.12314,7.01253,1442,1077,365,10,10,15.9,6.2,8.6,1.1,0,0,,0,1,,,
+chaeserrugg,Chäserrugg,SG,Wildhaus-Alt St. Johann,47.17662,9.30838,2255,891,1364,9,9,33.2,7.2,24.5,1.5,2.7,1.4,,0,0,https://www.chaeserrugg.ch/en/webcam/,,https://www.chaeserrugg.ch
+gruesch-danusa,Grüsch Danusa,GR,Grüsch,46.94929,9.64343,1773,597,1176,9,9,21.5,2.1,16.1,3.3,0,0,63,0,0,https://www.gruesch-danusa.ch/webcam,,https://www.gruesch-danusa.ch
+les-paccots,Les Paccots,FR,Châtel-Saint-Denis,46.51388,6.94834,1487,1063,424,9,9,9.3,5.9,1.5,1.9,0,0,,0,0,,,
+hoch-ybrig,Hoch-Ybrig,SZ,Illgau,47.01084,8.78434,1831,892,939,8,8,35.9,12.1,13,10.8,0,2.5,62,0,0,https://www.hoch-ybrig.ch/winter/gebiet/webcams/,,https://www.hoch-ybrig.ch
+elm,Elm,GL,Glarus Süd,46.92299,9.15105,2101,1016,1085,8,8,26.7,13.2,8.8,4.7,0.8,3.2,,0,0,https://sportbahnenelm.ch/de/sportbahnen-elm/webcams.html,,https://www.sportbahnenelm.ch
+airolo,Airolo - Pesciüm,TI,Airolo,46.51189,8.60812,2250,1132,1118,8,8,20.4,0.9,8.8,10.7,0,0,59,0,0,https://www.airolo.ch/webcam-airolo.php,,https://www.airolo.ch
+engstligenalp,Engstligenalp,BE,Adelboden,46.4449,7.56935,2366,1405,961,8,8,11.2,5.3,3.9,2,0,0,,0,0,https://engstligenalp.roundshot.com/,,https://www.engstligenalp.ch
+unterbaech,Unterbäch - Brandalp,VS,Raron,46.27361,7.79212,2443,640,1803,7,7,22.9,14.2,5.4,3.3,0,0,49,0,1,https://unterbaech.ch/live-aktuelles/wetter-webcams/,,https://www.unterbaech.ch
+davos-rinerhorn,Rinerhorn,GR,Davos,46.74306,9.80477,2501,1454,1047,7,7,22.4,9.1,9.5,3.8,2.8,3.3,,0,0,https://www.davosklostersmountains.ch/en/mountains/winter/live-info/webcams,,https://www.davos.ch
+lauchernalp,Lauchernalp,VS,Wiler (Lötschen),46.41675,7.76612,3091,1403,1688,7,7,20.4,10.6,6.3,3.5,0,0,70,0,1,https://www.loetschental.ch/en/general/webcams,,https://www.lauchernalp.ch
+spluegen,Splügen - Tambo,GR,Rheinwald,46.53142,9.31641,2215,1484,731,7,7,19.4,10.4,6.8,2.2,0.7,1.3,,0,0,https://www.spluegen.ch/bergbahnen/wetter-webcams/,,https://www.spluegen.ch
+diavolezza,Diavolezza - Lagalb,GR,Pontresina,46.42888,9.98212,3003,2076,927,7,7,19.3,0,15,4.3,0,0,,0,0,https://www.corvatsch-diavolezza.ch/aktuelles/webcams,,https://www.diavolezza.ch
+moosalp,Moosalp,VS,Bürchen,46.25895,7.8241,2532,1477,1055,7,7,18.3,7.2,6.4,4.7,0,0,,0,1,https://www.moosalpregion.ch/aktuell/webcam/,,https://www.moosalpregion.ch
+ovronnaz,Ovronnaz,VS,Leytron,46.2041,7.1404,2454,1342,1112,7,7,17.3,1.7,12.3,3.3,0,0.1,65,0,1,https://www.ovronnaz.ch/webcams/,,https://www.ovronnaz.ch
+braunwald,Braunwald,GL,Glarus Süd,46.94204,8.99189,1904,1235,669,7,7,15.7,5.1,9.7,0.9,0,1.8,,0,0,,,https://www.braunwald.ch
+zuoz,Zuoz,GR,Zuoz,46.60264,9.95171,2451,1705,746,7,7,13.8,6.9,3.9,3,0.4,0,,0,0,,,
+nara,Nara,TI,Acquarossa,46.46289,8.89261,2131,914,1217,7,7,9.6,2.2,7.2,0.2,2.7,0.3,,0,0,,,
+moleson,Moléson,FR,Gruyères,46.55856,7.02665,1978,1109,869,7,7,9,5.2,1.4,2.4,0,0,,0,1,https://www.moleson.ch/webcams/,,https://www.moleson.ch
+les-pleiades,Les Pléiades,VD,Blonay - Saint-Légier,46.48927,6.91547,1395,1158,237,7,7,6.3,3.2,3.1,0,0,0.1,,0,1,,,https://www.lespleiades.ch
+saas-grund,Hohsaas,VS,Saas-Grund,46.13763,7.96123,3105,1553,1552,6,6,17.3,2.1,15,0,3.1,3.8,,0,0,https://www.saas-fee.ch/de/webcam,,https://www.saas-fee.ch
+san-bernardino,San Bernardino,GR,Mesocco,46.45755,9.1621,2514,1635,879,6,6,16.9,6.9,8.3,1.7,0,0,,0,0,https://www.visit-moesano.ch/it/webcams,,https://www.sanbernardino.ch
+arolla,Arolla,VS,Evolène,46.02104,7.47044,2877,1982,895,6,6,15.7,12.1,2.1,1.5,8,0.1,,0,1,,,
+les-rasses,Les Rasses - Sainte-Croix,VD,Sainte-Croix,46.83457,6.52876,1564,1175,389,6,6,13.1,5.8,4.6,2.7,0,0,,0,1,,,https://www.lesrasses.ch
+sattel-hochstuckli,Sattel-Hochstuckli,SZ,Sattel,47.06702,8.64864,1231,776,455,6,6,11,7.6,3.4,0,0,2.5,,0,1,,,https://www.sattel-hochstuckli.ch
+kandersteg,Kandersteg - Oeschinensee,BE,Kandersteg,46.50035,7.70024,1730,1199,531,6,6,9.5,5.6,3.9,0,0,1.5,,0,0,https://adelboden-lenk-kandersteg.ch/webcams,,https://www.kandersteg.ch
+saas-almagell,Heidbodme,VS,Saas-Almagell,46.08868,7.96458,2347,1673,674,6,6,9.4,3.9,5.1,0.3,0,0,57,0,1,https://www.saas-fee.ch/de/webcam,,https://www.saas-fee.ch
+ebenalp,Ebenalp,AI,Schwende-Rüte,47.28913,9.41763,1720,846,874,6,6,9.2,1.2,7.3,0.7,0.3,0,,0,0,https://ebenalp.roundshot.com/,,https://www.ebenalp.ch
+jeizinen,Jeizinen,VS,Gampel-Bratsch,46.33356,7.72492,2193,1530,663,6,6,9.1,7.5,1.4,0.2,0,0,,0,1,,,https://lgj.ch/
+wolzenalp,Wolzenalp,SG,Nesslau,47.2278,9.15576,1464,728,736,6,6,8.4,0.1,5.5,2.8,0,1.7,40,0,0,https://wolzenalp.ch/de/webcams.html,,https://www.wolzenalp.ch
+rigi,Rigi,SZ,Arth,47.04725,8.46948,1605,1322,283,6,6,7.3,3.5,3.8,0,0,7.7,,0,0,https://www.rigi.ch/informieren/webcams,,https://www.rigi.ch
+tschentenalp,Tschentenalp,BE,Adelboden,46.49839,7.55291,1948,1306,642,6,6,6.5,1.7,4.8,0,1.1,4.1,,0,0,https://tschentenalp.ch/webcam/,,https://www.tschentenalp.ch
+brunni-engelberg,Brunni,OW,Engelberg,46.8282,8.41278,2058,1002,1056,6,6,5.3,2.8,1.6,0.8,1.8,1.6,,0,0,https://brunni.ch/en/Info/webcam-weather,,https://www.brunni.ch
+evolene,Evolène,VS,Evolène,46.11758,7.45093,2632,1356,1276,5,5,21.8,5.8,10.9,5.1,0,0,,0,1,,,
+tschiertschen,Tschiertschen,GR,Chur,46.8075,9.5936,2393,1152,1241,5,5,20.3,9.2,9.2,1.7,4.2,2.8,61,0,0,https://www.tschiertschen.ch/de/service/aktuelles/leider-sind-aufgrund-wartungsarbeiten-steuerung-bis-weiteres-keine-livebilder,,https://www.tschiertschen.ch
+nax,Nax - Mont-Noble,VS,Mont-Noble,46.21387,7.47376,2640,1507,1133,5,5,19.3,6.4,12.9,0,0,0,,0,1,,,
+amden,Amden - Arvenbüel,SG,Amden,47.15351,9.16585,1646,908,738,5,5,12.8,5,7.8,0,0,0,41,0,0,https://amden-weesen.ch/planen-informieren/webcam-wetter,,https://www.amden.ch
+schwarzsee,Schwarzsee - Kaiseregg,FR,Plaffeien,46.66271,7.29543,1745,1044,701,5,5,12.2,7.4,4.4,0.4,0,0,,0,1,https://fribourg.ch/de/schwarzsee/webcams/schwarzsee-gassera/,,https://www.schwarzsee.ch
+la-berra,La Berra,FR,La Roche,46.67945,7.16546,1633,1039,594,5,5,9.4,6.2,3.2,0,0,0,,0,1,https://www.laberra.ch/de/de/webcam,,https://www.laberra.ch
+davos-schatzalp,Schatzalp - Strela,GR,Davos,46.80546,9.80996,2353,1563,790,5,5,7.6,5.7,1.9,0,0,2.3,,0,0,https://www.schatzalp.ch/livecams,,https://www.schatzalp.ch
+gstaad-wispile,Wispile,BE,Saanen,46.45315,7.29134,1934,1044,890,5,5,7.3,3.2,3,1.1,0,0,,0,1,https://bergbahnen-gstaad.ch/en/winter/information/webcams,,https://www.gstaad.ch
+moerlialp,Mörlialp,OW,Giswil,46.82263,8.10701,1837,1355,482,5,5,5.1,1,2.9,1.2,0,0,,0,1,,,https://www.moerlialp.ch
+rosswald,Rosswald,VS,Ried-Brig,46.30904,8.05198,2536,1040,1496,5,5,4.8,1.5,0.9,2.4,0,0,49,0,1,https://www.rosswald-bahnen.ch/webcams/,,https://www.rosswald-bahnen.ch
+pres-dorvin,Les Prés-d'Orvin,BE,Orvin,47.14787,7.17063,1228,1024,204,5,5,4.3,1.5,2.8,0,0,0,,0,1,,,
+st-cergue,Saint-Cergue,VD,Saint-Cergue,46.447,6.15312,1185,1036,149,5,5,3.1,2,0.6,0.5,0,0,,0,1,,,
+bosco-gurin,Bosco Gurin,TI,Bosco/Gurin,46.31633,8.46628,2331,1480,851,4,4,18.5,5.6,9,3.9,0,0,,0,0,,,https://www.bosco-gurin.ch
+tschappina,Tschappina - Urmein - Heinzenberg,GR,Urmein,46.6956,9.36182,2164,1547,617,4,4,18.2,9.6,8.6,0,0,0,,0,0,https://www.skilifte-tschappina.ch/webcam,,https://www.skilifte-tschappina.ch
+hochwang,Hochwang,GR,Arosa,46.85129,9.65096,2299,1527,772,4,4,17.6,6.6,9.2,1.8,0,0,,0,0,,,https://www.hochwang.ch
+visperterminen,Visperterminen - Giw,VS,Visperterminen,46.25398,7.92421,2309,1340,969,4,4,16.4,8.7,6.3,1.4,0,0,,0,1,,,https://www.heidadorf.ch
+minschuns,Minschuns,GR,Val Müstair,46.6432,10.32773,2663,2127,536,4,4,15.8,8,5.6,2.2,0,0,42,0,0,https://www.minschuns.ch/info-val-m%C3%BCstair/webcams/,,https://www.minschuns.ch
+bellwald,Bellwald,VS,Bellwald,46.43998,8.16631,2558,1612,946,4,4,15.7,9,5.4,1.3,0,0.6,,0,0,https://www.bellwald.ch/hier-jetzt/live/wetter-webcams,,https://www.bellwald.ch
+vals,Vals,GR,Vals,46.60297,9.13663,2862,1248,1614,4,4,15.4,3.5,8.4,3.5,0,0,39,0,0,https://vals.ch/aktuell/webcam/,,https://www.vals.ch
+vicheres,Vichères - Bavon,VS,Liddes,45.98521,7.15101,2265,1595,670,4,4,14.9,7.8,5.4,1.7,0,0,46,0,0,https://www.saint-bernard.ch/fr/pratique/webcams-81/,,https://www.vicheres.ch
+bivio,Bivio,GR,Surses,46.4578,9.64488,2546,1767,779,4,4,14.7,5.3,8,1.4,0,0.1,,0,0,https://www.valsurses.ch/de/webcams,,https://www.valsurses.ch/de/bivio/winter
+eischoll,Eischoll,VS,Raron,46.28867,7.77656,2130,638,1492,4,4,14.6,6.9,5.6,2.1,0,0,,0,1,https://www.eischoll.ch/webcams-wetter/,,https://www.eischoll.ch
+les-marecottes,Les Marécottes,VS,Salvan,46.11906,6.99428,2195,1123,1072,4,4,14.6,9.8,3.7,1.1,0,5.6,,0,1,,,https://www.telemarecottes.ch
+jaun,Jaun,FR,Jaun,46.60577,7.28797,1570,1021,549,4,4,12.8,7.3,5.1,0.4,0,0,,0,1,,,
+charmey,Charmey,FR,Val-de-Charmey,46.62806,7.20488,1619,871,748,4,4,11.5,6.5,3.7,1.3,1,3.3,,0,1,https://www.charmey.ch/en/webcams/,,https://www.charmey.ch
+cari,CarÃ¬,TI,Faido,46.50537,8.81772,2280,1627,653,4,4,11.2,6.1,2.4,2.7,0,0,,0,0,,,
+axalp,Axalp,BE,Brienz (BE),46.71627,8.03959,1959,1422,537,4,4,10.9,8.1,1,1.8,1.5,0,,0,1,https://www.axalp.ch/besucherinfo/webcam/,,https://www.axalp.ch
+la-robella,La Robella,NE,Val-de-Travers,46.87682,6.55,1431,770,661,4,4,10.8,6.6,2.4,1.8,0,0,29,0,1,https://www.robella.ch/webcam/,,https://www.robella.ch
+wiriehorn,Wiriehorn,BE,Diemtigen,46.59926,7.53768,1760,996,764,4,4,10,4.4,5.6,0,0,0,,0,1,https://www.wiriehorn.ch/info/information/webcams,,https://www.wiriehorn.ch
+brambrueesch,Brambrüesch,GR,Chur,46.8257,9.51359,2171,595,1576,4,4,9.9,2.3,5.2,2.4,0,0,,0,0,https://www.chur.graubuenden.ch/de/informieren/wetter-klima/webcams,,https://www.brambruesch.ch
+marbachegg,Marbachegg,LU,Escholzmatt-Marbach,46.84052,7.90551,1476,874,602,4,4,9.2,5.9,3.3,0,0,0,41,0,1,https://www.marbachegg.ch/de/informationen/webcam,,https://www.marbachegg.ch
+atzmaennig,Atzmännig,SG,Eschenbach (SG),47.28177,8.99855,1186,825,361,4,4,8.4,3,5.4,0,0,1.9,35,0,0,https://www.atzmaennig.ch/webcam/,,https://www.atzmaennig.ch
+grimmialp,Grimmialp,BE,Diemtigen,46.56314,7.48479,1833,1229,604,4,4,8,4.6,1.2,2.2,1.6,0,,0,1,https://www.prowebcam.ch/webcam/stierenberg/,,https://www.grimmialp.ch
+feldis,Feldis,GR,Domleschg,46.79554,9.43879,1996,1472,524,4,4,7.9,0.1,6.8,1,0.8,0.8,,0,0,,,
+la-fouly,La Fouly,VS,Orsières,45.93103,7.10374,2170,1607,563,4,4,7.9,4.5,1.4,2,2.4,0,46,0,0,https://www.saint-bernard.ch/fr/pratique/webcams-81/,,https://www.lafouly.ch
+biel-kinzig,Biel-Kinzig,UR,Bürglen (UR),46.89433,8.70228,1940,1256,684,4,4,7.3,2.4,4.9,0,0,0,40,0,0,https://backend.roundshot.com/js/roundshot_animated_thumbnail.js,,https://www.biel-kinzig.ch
+labbaye,L'Abbaye,VD,L'Abbaye,46.63952,6.32078,1434,1011,423,4,4,7.1,4.8,0.9,1.4,0,0,,0,1,,,
+aeschiried,Aeschiried,BE,Krattigen,46.64701,7.73202,1385,914,471,4,4,6.9,3.2,3.2,0.5,0,0,,0,1,,,https://www.skilift-aeschiried.ch
+eriz,Eriz,BE,Horrenbach-Buchen,46.78071,7.82592,1379,1044,335,4,4,5.7,2.7,1.5,1.5,0,0,,0,1,,,
+champex-lac,Champex-Lac,VS,Orsières,46.02735,7.10515,2184,1468,716,4,4,5.1,1.8,2.3,1,1.3,0.2,46,0,0,https://www.saint-bernard.ch/fr/pratique/webcams-81/,,https://www.champex.ch
+oberiberg,Oberiberg,SZ,Oberiberg,47.03756,8.78297,1332,1080,252,4,4,3.9,3.9,0,0,0,0,,0,0,,,
+rochers-de-naye,Rochers de Naye,VD,Montreux,46.4383,6.97938,2016,1287,729,4,4,3.9,0.1,0.7,3.1,2.8,0,,0,1,,,
+pian-cales,Pian Cales,GR,Mesocco,46.46303,9.19472,1780,1610,170,4,4,3.7,2.3,1.4,0,0,0,,0,0,,,
+campo-blenio,Campo Blenio,TI,Blenio,46.55873,8.93633,1578,1204,374,4,4,2.6,1.6,1,0,0,0,32,0,0,https://www.mywebcam.ch/campoblenio/,,https://www.campoblenio.ch
+berguen-tect,Tect - Zinols,GR,Bergün Filisur,46.62705,9.74263,1543,1367,176,4,4,2.6,2.1,0.5,0,0,0,,0,0,,,
+gspon,Gspon,VS,Staldenried,46.22696,7.89639,2193,1154,1039,4,4,2.3,0.6,1.7,0,0,0,,0,1,,,
+la-trelasse,La Trélasse,VD,Saint-Cergue,46.45185,6.10492,1221,1192,29,4,4,0.7,0.7,0,0,0,0.1,,0,0,,,
+val-de-ruz-village-lifts,Val-de-Ruz village lifts,NE,Val-de-Ruz,47.07083,6.87119,1314,1235,79,4,4,0.1,0.1,0,0,0,0,,0,0,,,https://www.toboggans.ch/
+gemsstock,Gemsstock,UR,Andermatt,46.61882,8.59951,2955,1436,1519,3,3,14.1,1.8,7.4,4.9,14.3,0,99,0,0,https://www.andermatt-sedrun-disentis.ch/en/stories/webcams,,https://www.andermatt-sedrun-disentis.ch
+schwanden-sigriswil,Schwanden - Sigriswil,BE,Sigriswil,46.7314,7.7403,1460,1075,385,3,3,11.8,6.6,3.1,2.1,0,0,,0,1,,,
+darlux,Darlux,GR,Bergün Filisur,46.62364,9.77518,2568,1385,1183,3,3,10,1.6,7.8,0.6,0,7.2,,0,0,https://www.berguen-filisur.graubuenden.ch/de/webcams,,https://www.berguen-filisur.ch
+fideriser-heuberge,Fideriser Heuberge,GR,Fideris,46.86613,9.72696,2355,1948,407,3,3,9,4,4.4,0.6,0,3.3,,0,0,,,https://www.heuberge.ch
+tramelan,Tramelan,BE,Tramelan,47.20907,7.08262,1209,925,284,3,3,8.2,4.4,1.6,2.2,0,0,,0,1,,,
+niederhorn,Niederhorn,BE,Beatenberg,46.69826,7.76728,1945,1121,824,3,3,7.9,2.4,5.5,0,0,0,,0,1,,,http://www.niederhorn.ch
+la-forclaz,La Forclaz,VS,Evolène,46.08816,7.52248,2205,1697,508,3,3,7.8,2.5,3.5,1.8,0,0,,0,1,,,
+gantrisch-gurnigel,Gantrisch - Gurnigel,BE,Riggisberg,46.73458,7.45066,1574,1199,375,3,3,7.3,6.1,1.2,0,0,0,44,0,1,https://skiliftegantrischgurnigel.ch/de/webcam,,https://www.skiliftegantrischgurnigel.ch/
+hohwald,Hohwald,BE,Beatenberg,46.707,7.81707,1605,1286,319,3,3,6.6,4.5,2.1,0,0,0,,0,1,,,
+la-corbatiere,La Corbatière - La Roche-aux-Crocs,NE,La Sagne,47.06733,6.85145,1336,1090,246,3,3,5.8,3.7,1,1.1,0,0,,0,0,,,
+rathvel,Rathvel,FR,Châtel-Saint-Denis,46.54303,6.97479,1491,1190,301,3,3,5.6,2.6,3,0,0,0,,0,1,,,https://www.rathvel.ch
+degersheim,Degersheim - Fuchsacker,SG,Degersheim,47.36476,9.1979,1051,808,243,3,3,5.4,3.2,2.2,0,0,0,,0,0,,,
+prato-leventina,Prato Leventina,TI,Quinto,46.48014,8.76722,1272,1044,228,3,3,4.9,4,0.4,0.5,0,0,,0,0,,,
+rigi-scheidegg,Rigi Scheidegg,SZ,Gersau,47.025,8.52666,1646,1012,634,3,3,4.6,1.9,2.7,0,0,0,,0,0,,,
+les-breuleux,Les Breuleux,BE,Villeret,47.19228,7.01398,1242,1069,173,3,3,4.5,2.6,1.9,0,0,0,,0,0,,,https://www.telebreuleux.ch
+oberholz-farner,Oberholz - Farner,SG,Eschenbach (SG),47.2873,8.94612,1170,846,324,3,3,4.2,3.3,0.9,0,0,0,,0,0,,,
+sommartel,Sommartel,NE,Le Locle,47.03225,6.74652,1303,1096,207,3,3,3.9,2,0.8,1.1,0,0,20,0,0,,,https://www.teleski-sommartel.ch/
+aela-maloja,Aela (Maloja),GR,Bregaglia,46.39633,9.70089,2135,1801,334,3,3,3.1,0,1.9,1.2,0,0,,0,0,,,
+balmberg,Balmberg,SO,Balm bei Günsberg,47.26303,7.53615,1271,1063,208,3,3,3,1.9,0.9,0.2,0,0,,0,1,https://www.balmberg.ch/,,https://www.balmberg.ch
+muenster-geschinen,Münster-Geschinen,VS,Goms,46.49133,8.26908,1590,1361,229,3,3,2.6,2.6,0,0,0,0,,0,0,,,
+bannalp,Bannalp,NW,Wolfenschiessen,46.87435,8.4359,1792,913,879,3,3,2.2,2,0.2,0,0,0,34,0,0,,,https://www.bannalp.ch
+selfranga,Selfranga,GR,Klosters,46.86149,9.88739,1354,1182,172,3,3,1.8,1.8,0,0,0,0,30,0,0,,,http://www.skiliftselfranga.ch/
+sedrun-valtgeva,Druni KidsArena Valtgeva,GR,Tujetsch,46.68349,8.76679,1538,1449,89,3,3,1.7,1.7,0,0,0,0,,0,0,,,
+bruesti,Brüsti,UR,Attinghausen,46.84676,8.60659,1601,1428,173,3,3,1.3,0,1.3,0,0,0,,0,0,,,https://www.bruesti.ch
+baeretswil,Bäretswil,ZH,Bäretswil,47.33945,8.8635,842,712,130,3,3,1.2,0.8,0.4,0,0,0.3,,0,0,,,
+bennau,Bennau,SZ,Einsiedeln,47.14412,8.73132,1051,883,168,3,3,1.2,1.2,0,0,0,0,,0,0,,,
+wirzweli,Wirzweli,NW,Dallenwil,46.91335,8.36633,1332,565,767,3,3,1,1,0,0,0,0,,0,0,,,https://www.wirzweli.ch
+friherrenberg,Friherrenberg,SZ,Einsiedeln,47.12633,8.76294,1113,917,196,3,3,0.8,0,0,0,0,0,,0,0,https://www.skilift-einsiedeln.ch/webcam,,https://www.skilift-einsiedeln.ch
+haldi,Haldi,UR,Schattdorf,46.85978,8.67564,1390,490,900,3,3,0.7,0.7,0,0,0,0,,0,0,https://haldi-uri.ch/webcams,,https://www.haldi-uri.ch
+sarn-heinzenberg,Sarn - Heinzenberg,GR,Cazis,46.72597,9.38533,2075,1309,766,2,2,16.2,16.2,0,0,0,0.9,,0,0,,,
+ruschegg,Rüschegg,BE,Rüschegg,46.74626,7.42636,1556,1048,508,2,2,11.2,7.3,3.1,0.8,0,0,,0,1,https://www.rueschegg-ski.ch/webcam,,https://www.rueschegg-ski.ch/
+rothwald,Rothwald - Wasenalp,VS,Ried-Brig,46.27475,8.05061,2270,1750,520,2,2,9.3,5.4,2.5,1.4,0,0,,0,0,https://www.rothwald.ch/service1/webcam.php,,https://www.rothwald.ch
+dent-de-vaulion-le-morez,Dent de Vaulion - Le Morez,VD,Vaulion,46.68288,6.35998,1473,1153,320,2,2,7.3,4.8,1.8,0.7,0,0,,0,0,https://www.dent-de-vaulion.ch/webcams/,,https://www.dent-de-vaulion.ch/
+kiental,Kiental,BE,Reichenbach im Kandertal,46.58054,7.71232,1490,926,564,2,2,7,1.1,4.5,1.4,0,0,,0,1,,,
+avers,Avers,GR,Avers,46.44559,9.54912,2535,1982,553,2,2,6.4,6.4,0,0,0,0,,0,0,,,
+cret-du-puy,Crêt-du-Puy,NE,Val-de-Ruz,47.09121,6.98873,1260,870,390,2,2,6.1,4.1,0.8,1.2,0,0,,0,1,,,
+eggberge,Eggberge,UR,Altdorf (UR),46.90016,8.64454,1747,436,1311,2,2,5.5,3.5,2,0,0,0,,0,0,https://www.eggberge.ch/news/webcam,,https://www.eggberge.ch/region/winter/skifahren
+bumbach,Bumbach - Schangnau,BE,Schangnau,46.8035,7.88575,1355,917,438,2,2,5,2.2,2.8,0,0,0,,0,0,,,https://www.bumbach.ch
+faltschen,Faltschen,BE,Reichenbach im Kandertal,46.629,7.72323,1365,1030,335,2,2,4.8,2.7,2.1,0,0,0,,0,1,,,
+ratzi-spiringen,Ratzi - Spiringen,UR,Spiringen,46.88422,8.73147,1844,949,895,2,2,4.8,3.2,1.6,0,0,0,,0,0,https://ratzi.ch/webcams,,https://ratzi.ch/
+le-brassus,Le Brassus,VD,Le Chenit,46.57621,6.21751,1366,1062,304,2,2,4.7,2.3,1.3,1.1,0,0,,0,1,,,
+jaunpass,Jaunpass,BE,Boltigen,46.59654,7.34126,1608,1405,203,2,2,4.6,3,0.8,0.8,0,0,,0,1,,,
+selital,Selital - Schwarzenbühl,BE,Rüschegg,46.74504,7.39344,1601,1293,308,2,2,4.4,1.9,2,0.5,0,0,,0,1,,,
+schilt,Schilt,GL,Glarus Nord,47.07457,9.09458,1602,1110,492,2,2,4.3,2.3,1.3,0.7,0.3,0,,0,0,,,https://www.skiliftschilt.ch
+nollen-unterageri,Nollen - Unterägeri,ZG,Unterägeri,47.12645,8.55922,1047,766,281,2,2,3.9,2.2,1.3,0.4,0,0.1,,0,0,,,https://www.nollenaegeri.ch/
+hemberg,Hemberg,SG,Neckertal,47.2824,9.17371,1127,964,163,2,2,3.6,2.2,1.4,0,0,0,,0,0,https://skilifthemberg.ch/webcam/,,https://www.skilifthemberg.ch
+gitschenen-isenthal,Gitschenen - Isenthal,UR,Isenthal,46.90067,8.50708,1580,990,590,2,2,3.4,1.8,1.6,0,0,0,,0,0,https://skiliftgitschenen.ch/gitschenen/webcam/,,https://skiliftgitschenen.ch/
+fischenthal,Fischenthal,ZH,Fischenthal,47.32152,8.92929,1049,824,225,2,2,3.2,1.2,1.4,0.6,0,0,,0,0,https://www.skilift-fischenthal.ch/webcam,,https://www.skilift-fischenthal.ch/
+steg,Steg,ZH,Fischenthal,47.34137,8.93432,999,711,288,2,2,3.2,1.9,1.3,0,0,0.2,30,0,0,https://www.skiliftsteg.ch/webcam,,https://www.skiliftsteg.ch/
+tanzboden,Tanzboden,SG,Ebnat-Kappel,47.24871,9.1097,1182,640,542,2,2,3.1,1.6,1.5,0,1.2,0,34,0,0,,,https://www.skilift-tanzboden.ch/
+gonten,Gonten - Alpsteinblick,AI,Gonten,47.31715,9.34475,1101,890,211,2,2,3,3,0,0,0,3.2,,0,0,,,
+langenbruck,Langenbruck,BL,Langenbruck,47.34317,7.76355,932,698,234,2,2,2.6,2.6,0,0,0,0,,0,0,,,http://deinkick.ch/skiboard.htm
+seebodenalp,Seebodenalp,SZ,Küssnacht (SZ),47.06778,8.46056,1228,1036,192,2,2,2.6,2.1,0.5,0,0,0,,0,0,,,https://www.seebodenalp.ch
+les-giettes,Les Giettes,VS,Monthey,46.21691,6.95463,1697,1281,416,2,2,2,0.8,1.2,0,0,0,,0,0,,,https://telegiettes.ch/
+la-forclaz-vd,La Forclaz VD,VD,Ormont-Dessous,46.3484,7.06893,1429,1258,171,2,2,1.9,1.3,0.6,0,0,0,,0,0,,,https://www.teleskislaforclaz.ch/
+les-genevez,Les Genevez,JU,Les Genevez (JU),47.24731,7.13558,1172,1049,123,2,2,1.9,0.7,1.2,0,0.5,0,,0,0,https://juratourisme.roundshot.com/saignelegier/,,https://www.telegenevez.ch/
+saint-george,Saint-George,VD,Saint-George,46.51775,6.25624,1144,977,167,2,2,1.9,1.1,0.8,0,0,0.2,,0,0,https://www.stgeorge.ch/f/activites-tourisme-loisirs/ski-nordique/webcam.asp,,https://www.stgeorge.ch/f/activites-tourisme-loisirs/ski-alpin/plan-et-etat-pistes-alpines.asp
+cioss-prato,Cioss Prato,TI,Bedretto,46.49169,8.48491,1600,1543,57,2,2,1.6,1.6,0,0,0,0,19,0,0,,,https://ciossprato.jimdofree.com/inverno/
+linden,Linden - Schindelberg,BE,Linden,46.84007,7.67776,1087,920,167,2,2,1.6,1.6,0,0,0.7,0,,0,1,,,
+mont-gibloux,Mont-Gibloux,FR,Gibloux,46.69015,7.0353,1152,961,191,2,2,1.6,0.2,1.4,0,0,0,,0,0,,,https://www.mont-gibloux.ch/
+urnasch-osteregg,Urnäsch Osteregg,AR,Urnäsch,47.31001,9.28653,1083,831,252,2,2,1.6,0.2,1.4,0,0.5,0,,0,0,,,https://skilift-urnaesch.ch/pisten/
+wasen-i-e,Wasen i.E.,BE,Sumiswald,47.03584,7.79226,952,845,107,2,2,1.5,1.5,0,0,0,0,,0,0,,,https://www.skiliftwasen.ch/
+alpe-di-neggia,Alpe di Neggia,TI,Gambarogno,46.11107,8.84345,1527,1375,152,2,2,1.4,1.1,0.3,0,0,0,,0,0,,,https://alpedineggia.ch/it
+samedan-survih,Survih,GR,Samedan,46.53543,9.86433,1900,1761,139,2,2,1.4,1.4,0,0,0,0,,0,0,,,
+ghoch,Ghöch,ZH,Bäretswil,47.3328,8.9007,1019,953,66,2,2,1.3,1.1,0.2,0,0,0,22,0,0,,,https://www.ghoech.ch/skilifte-1.html
+grenchenberg,Grenchenberg,SO,Grenchen,47.22355,7.38348,1362,1242,120,2,2,0.9,0.4,0.5,0,0,0,24,0,1,,,https://jurasonnenseite.ch/erleben/auf-dem-berg/skilift
+bildhaus,Bildhaus,SG,Gommiswald,47.24894,9.03388,863,807,56,2,2,0.8,0.8,0,0,0,2.3,,0,0,,,https://www.skilift-bildhaus.ch/skigebiet
+raten,Raten,ZG,Oberägeri,47.1405,8.66705,1119,1078,41,2,2,0.6,0.6,0,0,0,0.2,15,0,0,https://www.luegau.ch/ratencam/,,https://www.skilift-raten.ch
+luina,Lüina,TI,Airolo,46.53046,8.61475,1261,1178,83,2,2,0.5,0.5,0,0,0,0,,0,0,,,
+mauborget-village-lifts,Mauborget village lifts,VD,Mauborget,46.85439,6.60594,1190,1121,69,2,2,0.4,0.4,0,0,0,0.1,,0,0,,,
+pontresina-languard,Languard,GR,Pontresina,46.49027,9.91163,2326,1774,552,2,2,0.3,0.3,0,0,0,0,,0,0,,,https://www.pontresina.ch
+koniz-village-lifts,Köniz village lifts,BE,Köniz,46.91877,7.44211,854,797,57,2,2,0,0,0,0,0,0,,0,0,,,
+lens-village-lifts,Lens village lifts,VS,Lens,46.3021,7.4626,1469,1427,42,2,2,0,0,0,0,0,0,,0,0,,,
+zugerberg,Zugerberg,ZG,Zug,47.14834,8.53371,982,559,423,2,2,0,0,0,0,0,2.7,,0,0,,,
+habkern,Habkern,BE,Habkern,46.7319,7.85399,1473,1134,339,1,1,7.8,2.4,3.3,2.1,0,0,,0,1,,,
+hohe-winde-beinwil,Hohe Winde - Beinwil,SO,Beinwil (SO),47.34662,7.59375,1063,765,298,1,1,5.7,2.9,1.3,0,0,0,28,0,1,,,https://www.hohe-winde.ch/
+springenboden,Springenboden,BE,Diemtigen,46.61709,7.57672,1525,1206,319,1,1,5.7,3.7,2,0,0,0,,0,1,https://www.springenboden.ch/webcam_gross.htm,,https://www.springenboden.ch
+sollegg,Sollegg,AI,Appenzell,47.31998,9.40149,1167,810,357,1,1,5.5,2,3,0.5,0,0,27,0,0,,,https://www.skilift-sollegg.ch/
+pany,Pany,GR,Luzein,46.9342,9.76327,1562,1333,229,1,1,5.3,5.3,0,0,0,0,,0,0,https://www.skiliftpany.ch/webcams/,,https://www.skiliftpany.ch/
+rothenthurm,Rothenthurm - Biberegg,SZ,Rothenthurm,47.08908,8.68218,1328,954,374,1,1,5,2.2,1.4,1.4,0,0,,0,0,,,
+l-orient,L'Orient,VD,Le Chenit,46.59657,6.24391,1289,1026,263,1,1,4.8,1.3,1.3,2.2,0,0,,0,1,,,
+runal-pera-trun,Runal Péra Trun,GR,Trun,46.73919,8.96611,1047,921,126,1,1,3.8,3.8,0,0,0,0,,0,0,,,https://runalpera.ch/de/
+gstaad-wasserngrat,Gstaad - Wasserngrat,BE,Saanen,46.46336,7.31776,1932,1273,659,1,1,3.6,0,1.9,1.7,0,0,,0,1,,,
+rossberg-oberwil,Rossberg - Oberwil,BE,Oberwil im Simmental,46.63258,7.43947,1464,1148,316,1,1,3.3,2.1,1.2,0,0,0,,0,1,,,
+homberg,Homberg,BE,Homberg,46.76993,7.67768,1104,951,153,1,1,3.2,0.8,1.6,0.8,0,0,,0,1,https://skilift-homberg.ch/webcam/,,https://skilift-homberg.ch/
+junker-st-antonien,Junker - St. Antönien,GR,Luzein,46.97151,9.80304,1652,1399,253,1,1,3.1,2.4,0.7,0,0,0,34,0,0,https://www.skiliftjunker.ch/wetter-webcams,,https://www.skiliftjunker.ch/
+eggiwil,Eggiwil,BE,Eggiwil,46.88924,7.77193,1015,716,299,1,1,3,2.2,0.8,0,0,0,,0,0,,,
+ottenleue,Ottenleue,BE,Guggisberg,46.73505,7.36465,1627,1426,201,1,1,3,1,2,0,0,0,,0,1,,,https://www.skilift-ottenleue.ch/
+bischofsberg,Bischofsberg,AR,Heiden,47.43317,9.53326,939,806,133,1,1,2.8,1.3,1.5,0,0,0,,0,0,,,https://www.skiliftheiden.ch/
+brulisau-leugangen,Brülisau Leugangen,AI,Schwende-Rüte,47.29449,9.45094,1072,905,167,1,1,2.8,0,2.8,0,0,1.8,,0,0,https://skiliftbruelisau.ch/aktuelles/webcam-wetter/,,https://skiliftbruelisau.ch/skilift/
+la-combette,La Combette,VD,Baulmes,46.78004,6.47633,1427,1210,217,1,1,2.6,1.3,0.7,0.6,0,0,,0,1,,,
+oberegg-st-anton,Oberegg-St. Anton,AI,Oberegg,47.4151,9.54851,1074,847,227,1,1,2.6,1.4,1.2,0,0,0,,0,0,,,https://skilift-oberegg.ch/
+tristeli-st-margrethenberg,Tristeli St. Margrethenberg,SG,Pfäfers,46.9783,9.5044,1456,1190,266,1,1,2.3,1.3,1,0,0,0,28,0,0,,,https://www.skilift-tristeli.ch/
+wagital,Wägital,SZ,Vorderthal,47.12178,8.88496,1134,733,401,1,1,2.3,0,2.3,0,0,0,25,0,0,,,https://skilift-waegital.ch/
+la-martinaux,La Martinaux,VD,Lavey-Morcles,46.2162,7.04603,1682,1485,197,1,1,2.2,1.4,0.8,0,0.7,0,,0,0,,,https://skiclublavey.ch/
+lauenen,Lauenen,BE,Lauenen,46.41675,7.3172,1408,1239,169,1,1,2,2,0,0,0,0,,0,0,,,http://skilift-lauenen.ch/
+malbun,Malbun,SG,Buchs (SG),47.1465,9.43052,1483,1377,106,1,1,2,2,0,0,0,0,,0,0,,,https://www.ortsgemeinde-buchs.ch/freizeit/skilift/
+mastrils,Mastrils,GR,Landquart,46.96566,9.53562,952,719,233,1,1,1.9,1,0.9,0,0,0,18,0,0,https://webcam.skiliftmastrils.ch/,,https://skiliftmastrils.ch/
+mogno,Mogno,TI,Lavizzara,46.4278,8.66191,1259,1156,103,1,1,1.8,1.5,0.3,0,0,0,18,0,0,,,https://mognofreetime.ch/
+bundalift-davos,Bündalift - Davos,GR,Davos,46.80646,9.8481,1713,1556,157,1,1,1.7,1.4,0.3,0,0,0.4,,0,0,,,https://www.ssd.ch/infos/skigebiet-davos-klosters/
+flensa-seewis,Flensa-Seewis,GR,Seewis im Prättigau,46.9897,9.62855,1193,1013,180,1,1,1.6,1,0.6,0,0,0,,0,0,,,https://www.flensa.ch/
+grub-kaien,Grub-Kaien,AR,Grub (AR),47.44017,9.50395,1067,849,218,1,1,1.6,1.6,0,0,1.1,0,,0,0,,,https://skiliftgrub-kaien.ch/
+hochwacht,Hochwacht,SG,Mosnang,47.35937,9.04384,838,720,118,1,1,1.6,0.9,0.4,0.3,0,0,,0,0,,,
+schwengimatt,Schwengimatt,SO,Balsthal,47.29058,7.67441,1108,997,111,1,1,1.6,1.6,0,0,0,0,17,0,0,,,https://www.berggasthof-schwengimatt.ch/Skilift.htm
+gaehwil,Gähwil,SG,Kirchberg (SG),47.39243,9.00279,904,746,158,1,1,1.5,1.5,0,0,0,0,,0,0,,,
+hergiswil,Hergiswil,LU,Hergiswil bei Willisau,47.05894,7.95731,832,718,114,1,1,1.4,0,1.4,0,0,0,,0,0,,,https://www.kraeuterdorf.ch/aktivit%C3%A4ten/skilift-h%C3%BCbeli/
+tenna,Tenna,GR,Safiental,46.75179,9.33848,1792,1656,136,1,1,1.4,1.4,0,0,0,0,30,0,0,https://solar-skilift.ch/services/webcam/,,https://solar-skilift.ch/
+obermutten,Obermutten,GR,Thusis,46.67238,9.48707,1867,1730,137,1,1,1.3,0.7,0.6,0,0,0,,0,0,https://www.graubuenden.ch/en/webcams,,https://www.graubuenden.ch/en/activities/winter/skiing/ski-resorts/mutten
+oberwangen,Oberwangen,TG,Fischingen,47.42006,8.98492,764,624,140,1,1,1.3,0.8,0.5,0,0,0,,0,0,,,
+saas-balen,Saas-Balen,VS,Saas-Balen,46.15646,7.92777,1521,1473,48,1,1,1.3,0.3,1,0,0.9,0,,0,0,https://www.saas-fee.ch/de/webcam,,https://www.saas-fee.ch/de/offene-anlagen/saas-grund-saas-balen
+walterswil,Walterswil,BE,Walterswil (BE),47.11215,7.78623,776,678,98,1,1,1.3,1.3,0,0,0,0,,0,0,,,
+heiti-gsteig-b-gstaad,Heiti - Gsteig b. Gstaad,BE,Gsteig,46.37931,7.26471,1351,1223,128,1,1,1.2,0.7,0.5,0,0,0,45,0,0,https://bergbahnen-gstaad.ch/en/winter/information/webcams,,https://bergbahnen-gstaad.ch/en/winter
+hornli,Hörnli,SG,Neckertal,47.31178,9.21141,970,897,73,1,1,1.2,0.5,0.7,0,0,0,,0,0,,,
+vogelinsegg,Vögelinsegg,AR,Speicher,47.41403,9.43311,1026,943,83,1,1,1.2,1.2,0,0,0,0,,0,0,,,https://skilifte-speicher.ch/
+hapfere-plaffeien,Hapfere - Plaffeien,FR,Plaffeien,46.73286,7.27981,932,864,68,1,1,1,1,0,0,0,0,,0,0,,,https://www.hapfere.ch/skilift/
+heimenschwand,Heimenschwand,BE,Buchholterberg,46.82736,7.67724,1176,1002,174,1,1,0.9,0.9,0,0,0,0,,0,1,https://www.buchholterberg.ch/dorfleben/webcam.html/18,,https://www.buchholterberg.ch/dorfleben/skilift.html/45
+lourtier,Lourtier,VS,Val de Bagnes,46.05082,7.26859,1203,1098,105,1,1,0.9,0.9,0,0,0,0,,0,0,,,https://combin.ch/teleski/
+mayens-de-conthey,Mayens de Conthey,VS,Conthey,46.25285,7.28116,1439,1281,158,1,1,0.9,0.9,0,0,0,0,,0,1,,,https://www.teleconthey.ch/www/1-accueil
+schwellbrunn,Schwellbrunn,AR,Schwellbrunn,47.3447,9.2272,1080,1023,57,1,1,0.9,0.9,0,0,0,0,28,0,0,https://www.skilift-schwellbrunn.ch/Webcam-Bilder/,,https://www.skilift-schwellbrunn.ch/
+alvaneu,Alvaneu,GR,Albula/Alvra,46.67424,9.63999,1195,1141,54,1,1,0.8,0.8,0,0,0,0,18,0,0,,,https://www.skilift-alvaneu.ch/
+loh-hatzingen,Loh Hätzingen,GL,Glarus Süd,46.95712,9.03699,698,617,81,1,1,0.8,0.8,0,0,0,0,,0,0,,,https://www.skilift-haetzingen.ch/
+mittelwengi,Mittelwengi,SG,Kaltbrunn,47.1932,9.10618,1232,1152,80,1,1,0.8,0.4,0.4,0,0,0,,0,0,,,
+pre-de-la-charogne,Pré de la Charogne,NE,La Sagne,47.04437,6.80018,1137,1037,100,1,1,0.8,0.4,0.4,0,0,0,,0,0,,,
+sattelegg,Sattelegg,SZ,Vorderthal,47.12541,8.84823,1220,1179,41,1,1,0.8,0.8,0,0,0,0,,0,0,https://www.sattelegg.ch/webcam/,,https://www.sattelegg.ch/skilift/
+schafmatt,Schafmatt,BL,Oltingen,47.42138,7.95281,875,746,129,1,1,0.8,0.8,0,0,0,0,,0,0,https://www.skiriege-oltingen.ch/index.php/webcam/,,https://www.skiriege-oltingen.ch/
+sous-le-mont,Sous le Mont,BE,Tavannes,47.21616,7.21734,919,854,65,1,1,0.8,0.8,0,0,0,0,,0,0,,,
+beckenhalde,Beckenhalde,SG,St. Gallen,47.41374,9.38179,840,761,79,1,1,0.7,0.7,0,0,0.3,0.1,,0,0,,,
+chrachenhutte,Chrachenhütte,BE,Blumenstein,46.72923,7.51151,816,735,81,1,1,0.7,0.7,0,0,0,0,,0,0,,,
+gluringen,Gluringen,VS,Goms,46.46344,8.22798,1451,1328,123,1,1,0.7,0.7,0,0,0,0,,0,0,,,
+mottalift,Mottalift,GR,Klosters,46.88756,9.84018,1059,996,63,1,1,0.7,0.7,0,0,0,0,,0,0,,,
+sainte-croix-village-lift,Sainte-Croix village lift,VD,Sainte-Croix,46.82442,6.49365,1211,1142,69,1,1,0.7,0.4,0.3,0,0,0,,0,0,,,
+schnabelsberg,Schnabelsberg,SZ,Einsiedeln,47.14105,8.73753,1013,948,65,1,1,0.7,0.7,0,0,0,0,,0,0,,,https://www.schnabi.ch/Home.htm
+wilern,Wilern,VS,Binn,46.36086,8.18263,1550,1432,118,1,1,0.7,0.7,0,0,0,0,,0,0,,,
+bedea-novaggio,Bedea-Novaggio,TI,Lema,46.00929,8.86269,682,626,56,1,1,0.6,0,0,0,0,0.1,,0,0,,,https://scmontelema.ch/elementor-1877/
+casaccia,Casaccia,GR,Bregaglia,46.39368,9.66606,1608,1475,133,1,1,0.6,0.6,0,0,0,0,,0,0,https://www.bregaglia.ch/en/actuality/information/livecams,,https://www.bregaglia.ch/en/alpine-skiing
+krinau,Krinau,SG,Wattwil,47.31464,9.04971,914,821,93,1,1,0.6,0.6,0,0,0,0,,0,0,,,
+langis-glaubenberg,Langis - Glaubenberg,OW,Sarnen,46.89268,8.12253,1517,1449,68,1,1,0.6,0,0,0,0,0,24,0,0,,,https://www.outventure.ch/de/events/detail/skilift-langis
+lenz,Lenz,GR,Lantsch/Lenz,46.68369,9.56962,1382,1290,92,1,1,0.6,0.6,0,0,0,0,,0,0,,,https://www.skilift-lenz.ch/
+oberhelfenschwil,Oberhelfenschwil,SG,Neckertal,47.35216,9.11474,867,801,66,1,1,0.6,0.6,0,0,0,0,18,0,0,,,https://skilift-oberhelfenschwil.ch
+realp,Realp,UR,Realp,46.59846,8.49905,1655,1546,109,1,1,0.6,0.6,0,0,0,0,,0,0,,,https://www.realp.ch/Skilift-Realp.51.0.html
+sternenberg,Sternenberg,ZH,Bauma,47.38551,8.91355,880,835,45,1,1,0.6,0.6,0,0,0,0,,0,0,,,http://www.skilift-sternenberg.ch/
+la-cote-aux-fees,La Côte-aux-Fées,NE,La Côte-aux-Fées,46.86561,6.49961,1080,980,100,1,1,0.5,0.5,0,0,0,0,,0,0,,,
+musella-la-punt,Müsella - La Punt,GR,La Punt Chamues-ch,46.57125,9.93027,1788,1698,90,1,1,0.5,0.5,0,0,0,0,37,0,0,,,https://www.engadin.ch/de/guide/berge-bahnen/kleine-skigebiete/skilift-muesella-in-la-punt-chamues-ch
+bourg-saint-pierre,Bourg-Saint-Pierre,VS,Bourg-Saint-Pierre,45.96038,7.21043,1643,1578,65,1,1,0.4,0.4,0,0,0,0,,0,0,,,https://www.bourg-saint-pierre.ch/tourisme/teleski-de-la-lorette/
+gadmen,Gadmen,BE,Innertkirchen,46.73924,8.35053,1281,1200,81,1,1,0.4,0.4,0,0,0,0,,0,0,,,https://www.sc-gadmental.ch/Skilift
+hergiswil-langmattli,Hergiswil - Langmattli,NW,Hergiswil (NW),46.98183,8.28335,945,834,111,1,1,0.4,0.4,0,0,0,0,12,0,0,,,https://www.hergiswil.ch/de/freizeitkultur/skiliftlangmattli/
+hubelweid,Hubelweid,BE,Heiligenschwendi,46.75084,7.68481,1147,1102,45,1,1,0.4,0.3,0.1,0,0,0,20,0,0,,,https://asigrist20.wixsite.com/website
+les-prevondes,Les Prévondes,VD,Montreux,46.45821,6.93325,1070,982,88,1,1,0.4,0.4,0,0,0,2.2,,0,0,,,https://www.lesprevondes.ch/
+malleray-les-orvalles,Malleray - Les Orvalles,BE,Valbirse,47.22849,7.2707,846,781,65,1,1,0.4,0.4,0,0,0,0,,0,1,,,https://www.bikeparkvalbirse.ch/
+neuheim-village-lift,Neuheim village lift,ZG,Neuheim,47.20408,8.57373,695,670,25,1,1,0.4,0.4,0,0,0,0,,0,0,,,
+waldkirch-village-lift,Waldkirch village lift,SG,Waldkirch,47.45357,9.30204,847,788,59,1,1,0.4,0.4,0,0,0,0,,0,0,,,
+beinwil-freiamt-village-lift,Beinwil (Freiamt) village lift,AG,Beinwil (Freiamt),47.22296,8.32922,798,756,42,1,1,0.3,0.3,0,0,0,0.1,,0,0,,,
+brot-dessus,Brot-Dessus,NE,Brot-Plamboz,46.97117,6.74365,1059,1015,44,1,1,0.3,0.3,0,0,0,0,,0,0,,,https://www.mdt-ne.ch/region-1/pistes-de-ski-de-brot-dessus
+chuderhusi,Chuderhüsi,BE,Röthenbach im Emmental,46.87452,7.72074,1088,1017,71,1,1,0.3,0.3,0,0,0,0,,0,0,,,https://skilift-chuderhuesi.ch/
+egg,Egg,SH,Hallau,47.70009,8.43919,561,522,39,1,1,0.3,0.3,0,0,0,0,,0,0,,,
+eigenthal,Eigenthal,LU,Schwarzenberg,47.00391,8.21084,986,963,23,1,1,0.3,0.3,0,0,0,0.1,,0,0,,,https://www.eigenthal.ch/winter
+fohrlimatt,Föhrlimatt,AG,Wegenstetten,47.48751,7.92879,573,515,58,1,1,0.3,0.3,0,0,0,0,,0,0,,,
+regensberg,Regensberg,ZH,Regensberg,47.47488,8.4301,630,585,45,1,1,0.3,0.3,0,0,0,0,,0,0,https://skilift-regensberg.ch/webcam,,https://skilift-regensberg.ch/
+tarasp,Tarasp,GR,Scuol,46.77493,10.26144,1449,1409,40,1,1,0.3,0.3,0,0,0,0,,0,0,https://www.engadin.com/en/webcams-engadin,,https://www.engadin.com/en/tarasp-family-lift
+wuppenau-village-lift,Wuppenau village lift,TG,Wuppenau,47.49383,9.11994,728,690,38,1,1,0.3,0.3,0,0,0,0,,0,0,,,
+asp,Asp,AG,Densbüren,47.44252,8.0405,701,657,44,1,1,0.2,0.2,0,0,0,0,,0,0,,,
+blatten,Blatten,AR,Speicher,47.4056,9.44442,953,920,33,1,1,0.2,0.2,0,0,0,0,,0,0,,,https://skilifte-speicher.ch/
+froideville,Froideville,VD,Froideville,46.59284,6.685,834,790,44,1,1,0.2,0.2,0,0,0,0,,0,0,,,https://www.froideville.ch/ski
+menzingen-village-lift,Menzingen village lift,ZG,Menzingen,47.1822,8.59201,848,800,48,1,1,0.2,0.2,0,0,0,0,,0,0,,,
+mugi,Mugi,GL,Glarus,47.06238,9.04682,537,497,40,1,1,0.2,0.2,0,0,0,0,10,0,0,,,https://www.skilift-mugi.ch/joo5/
+oberwald,Oberwald,VS,Obergoms,46.53524,8.34834,1401,1370,31,1,1,0.2,0.2,0,0,0,0,,0,0,,,
+saalhochi,Saalhöchi,AG,Oberhof,47.42928,7.9895,769,723,46,1,1,0.2,0.2,0,0,0,0,,0,0,,,
+spitze,Spitze,SG,Eggersriet,47.44436,9.48062,925,878,47,1,1,0.2,0.2,0,0,0,0,,0,0,,,
+stich,Stich,SH,Thayngen,47.77331,8.65716,640,593,47,1,1,0.2,0.2,0,0,0.2,0,,0,0,,,
+baby-lift-homazo,Baby-lift Homâzo,VS,Evolène,46.08251,7.50793,1447,1442,5,1,1,0.1,0.1,0,0,0,0,,0,0,,,
+saxeten-village-lift,Saxeten village lift,BE,Saxeten,46.63224,7.82818,1185,1164,21,1,1,0.1,0.1,0,0,0,0,,0,0,,,
+unterschachen-village-lift,Unterschächen village lift,UR,Unterschächen,46.86073,8.77048,1010,1004,6,1,1,0.1,0.1,0,0,0,0,,0,0,,,
+adelboden-village-lift,Adelboden village lift,BE,Adelboden,46.48997,7.52711,1509,1489,20,1,1,0,0,0,0,0,0,,0,0,,,
+albula-alvra-village-lift,Albula/Alvra village lift,GR,Albula/Alvra,46.66237,9.54054,1400,1375,25,1,1,0,0,0,0,0,0,,0,0,,,
+dicki,Dicki,ZH,Weisslingen,47.43349,8.75957,575,494,81,1,1,0,0,0,0,0,0,18,0,0,,,https://www.nägelihof.ch/skilift-dicki/
+fischingen-village-lift,Fischingen village lift,TG,Fischingen,47.42365,8.91315,801,771,30,1,1,0,0,0,0,0,0,,0,0,,,
+goldiwil,Goldiwil,BE,Heiligenschwendi,46.75803,7.69465,1099,1096,3,1,1,0,0,0,0,0,0,,0,0,,,
+hampy,Hampy,BE,Adelboden,46.48159,7.56713,1351,1290,61,1,1,0,0,0,0,0,0,,0,0,,,
+heiligkreuz-first,Heiligkreuz - First,LU,Hasle (LU),46.94448,8.05276,1450,1150,300,1,1,0,0,0,0,0,0,,0,0,,,
+kirchberg-village-lift,Kirchberg village lift,SG,Kirchberg (SG),47.42487,9.01446,716,698,18,1,1,0,0,0,0,0,0,,0,0,,,
+les-verrieres-village-lift,Les Verrières village lift,NE,Les Verrières,46.89963,6.47744,1004,919,85,1,1,0,0,0,0,0,0,,0,0,,,
+lucky-skikift-aeschi,Lucky-Skikift Aeschi,BE,Aeschi bei Spiez,46.65568,7.69763,888,860,28,1,1,0,0,0,0,0,0,,0,0,,,
+mosere,Mösere,LU,Schwarzenberg,46.97951,8.17451,1328,1226,102,1,1,0,0,0,0,0,0,,0,0,,,
+nods,Nods - Chasseral,BE,Nods,47.11849,7.07691,1009,946,63,1,1,0,0,0,0,0,0,,0,0,,,
+davos-pischa,Pischa,GR,Davos,46.806,9.90747,2491,1804,687,1,1,0,0,0,0,3.3,0,,0,0,https://www.davosklostersmountains.ch/en/mountains/winter/live-info/webcams,,https://www.davos.ch
+rohrenmoos,Röhrenmoos,ZH,Dietikon,47.40071,8.38021,494,462,32,1,1,0,0,0,0,0,0,,0,0,,,https://www.dietikon.ch/sportanlagen/4000
+rossa-village-lift,Rossa village lift,GR,Rossa,46.37349,9.12869,1137,1094,43,1,1,0,0,0,0,0,0,,0,0,,,
+schafbuel-wildberg,Schafbüel-Wildberg,ZH,Wildberg,47.41986,8.81654,706,685,21,1,1,0,0,0,0,0,0,,0,0,,,https://www.skifahren-wildberg.ch/
+schupfheim,Schüpfheim,LU,Schüpfheim,46.95008,8.02574,890,757,133,1,1,0,0,0,0,0,0,,0,0,,,
