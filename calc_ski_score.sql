@@ -1,6 +1,6 @@
 USE skiresortrecommender;
 
-# Simulate selected user choices
+-- Simulate selected user choices
 SET @selected_week = 7;
 SET @skiing_level = "Advanced"; -- "Beginner", "Intermediate", "Advanced"
 SET @priority = "Balanced"; -- "Balanced", "Snow", "Powder"
@@ -10,10 +10,10 @@ SET @region = "BE"; -- all, BE, GR, VS, ...
 WITH SnowStats AS (
     SELECT
         station_id,
-        # Percentage of valid days with at least 50cm snow
+        -- Percentage of valid days with at least 50cm snow
         AVG(snow_depth_m >= 0.50) * 100
             AS snow_reliability,
-        # Percentage of valid days with at least 20cm fresh snow
+        -- Percentage of valid days with at least 20cm fresh snow
         AVG(fresh_snow_m >= 0.20) * 100
             AS powder_day_share
     FROM SnowMeasurement
@@ -29,7 +29,7 @@ WeatherStats AS (
     GROUP BY grid_id
 ),
 ScoringWeights AS (
-    # Apply different weights based on user input
+    -- Apply different weights based on user input
     SELECT
         CASE @priority
             WHEN 'Snow' THEN 0.7
@@ -58,14 +58,14 @@ ResortInputs AS (
         r.name,
         r.canton,
 
-        # Select piste length based on skiing level
+        -- Select piste length based on skiing level
         CASE @skiing_level
             WHEN 'Beginner' THEN r.easy_km
             WHEN 'Intermediate' THEN r.intermediate_km
             WHEN 'Advanced' THEN r.advanced_km
         END AS suitable_piste_km,
 
-        # Different normalization thresholds per difficulty
+        -- Different normalization thresholds per difficulty
         CASE @skiing_level
             WHEN 'Beginner' THEN 30.0
             WHEN 'Intermediate' THEN 60.0
@@ -87,7 +87,7 @@ ResortStats AS (
         ROUND(s.powder_day_share, 1) AS powder_day_share,
         ROUND(w.avg_temperature, 1) AS avg_temperature,
 
-        # Normalize piste length to a score between 0 and 100
+        -- Normalize piste length to a score between 0 and 100
         100 * LEAST(
             r.suitable_piste_km / r.piste_threshold_km,
             1
@@ -123,7 +123,7 @@ FinalScores AS (
         powder_day_share,
         avg_temperature,
 
-        # Calculate Ski Score (maximum 100 points)
+        -- Calculate Ski Score (maximum 100 points)
         ROUND(
             snow_weight * snow_reliability +
             powder_weight * powder_day_share +
