@@ -3,3 +3,11 @@
 .vscode
 backups/
 REMOTE_SERVER.md
+# Weather data and local files
+/era5_data/
+.DS_Store
+.venv/
+__pycache__/
+*.pyc
+.cdsapirc
+*.mp4
