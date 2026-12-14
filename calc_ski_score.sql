@@ -19,7 +19,7 @@ WITH SnowStats AS (
         AVG(fresh_snow_m >= 0.20) * 100
             AS powder_day_share
     FROM SnowMeasurement
-    WHERE WEEK(measurement_date, 3) = @selected_week
+    WHERE iso_week = @selected_week
     GROUP BY station_id
 ),
 WeatherStats AS (
@@ -27,7 +27,7 @@ WeatherStats AS (
         grid_id,
         AVG(temp_avg) AS avg_temperature
     FROM WeatherMeasurement
-    WHERE WEEK(measurement_date, 3) = @selected_week
+    WHERE iso_week = @selected_week
     GROUP BY grid_id
 ),
 ScoringWeights AS (
