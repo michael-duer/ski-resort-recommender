@@ -1,11 +1,13 @@
 USE skiresortrecommender;
 
 -- Simulate selected user choices
-SET @selected_week = 7;
+SET @selected_week = 28;
 SET @skiing_level = "Advanced"; -- "Beginner", "Intermediate", "Advanced"
-SET @priority = "Balanced"; -- "Balanced", "Snow", "Powder"
-SET @region = "BE"; -- all, BE, GR, VS, ...
+SET @priority = "Balanced"; -- "Balanced", "Snow", "Powder", "Pistes"
+SET @region = "all"; -- all, BE, GR, VS, ...
 
+-- Min share of days with enough snow in a given week
+SET @min_snow_reliability = 20;
 
 WITH SnowStats AS (
     SELECT
@@ -123,13 +125,19 @@ FinalScores AS (
         powder_day_share,
         avg_temperature,
 
-        -- Calculate Ski Score (maximum 100 points)
-        ROUND(
-            snow_weight * snow_reliability +
-            powder_weight * powder_day_share +
-            piste_weight * piste_score,
-            1
-        ) AS ski_score
+        -- Resorts with insufficient historical snow reliability
+        -- receive a score of 0 regardless of piste length
+        CASE
+            WHEN snow_reliability < @min_snow_reliability
+                THEN 0
+
+            ELSE ROUND(
+                snow_weight * snow_reliability +
+                powder_weight * powder_day_share +
+                piste_weight * piste_score,
+                1
+            )
+        END AS ski_score
 
     FROM ResortStats
 )
